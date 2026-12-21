@@ -5,13 +5,13 @@
 class Runreveal < Formula
   desc "RunReveal is your simple security data platform."
   homepage "https://runreveal.com"
-  version "2026.11.3"
+  version "2026.9.7"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/runreveal/homebrew-runreveal/releases/download/v2026.11.3/runreveal-darwin-amd64.tar.gz"
-      sha256 "b874503aa53e5549268164a0106928722138ef6aded84314a96838f24ae84a1f"
+      url "https://github.com/runreveal/homebrew-runreveal/releases/download/v2026.9.7/runreveal-darwin-amd64.tar.gz"
+      sha256 "e2d49cff53fe5bff7c4adfc0b130529913ff258a64261ca5eaf615974b05d535"
 
       define_method(:install) do
         bin.install "runreveal"
@@ -24,8 +24,8 @@ class Runreveal < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/runreveal/homebrew-runreveal/releases/download/v2026.11.3/runreveal-darwin-arm64.tar.gz"
-      sha256 "65f90e653c0f40183b82f659de0dd2bb556ff00950bdad1bdd002ecc5b0b5c9a"
+      url "https://github.com/runreveal/homebrew-runreveal/releases/download/v2026.9.7/runreveal-darwin-arm64.tar.gz"
+      sha256 "2d86bacfc76e0ff58ea9ae618d6d89a78a1d1550dbe681499172fadebb57743a"
 
       define_method(:install) do
         bin.install "runreveal"
@@ -41,8 +41,8 @@ class Runreveal < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runreveal/homebrew-runreveal/releases/download/v2026.11.3/runreveal-linux-amd64.tar.gz"
-      sha256 "c8eee3e5562fbf5da98d4730cbd74c92b91b9907f3722efaf4561654881bf385"
+      url "https://github.com/runreveal/homebrew-runreveal/releases/download/v2026.9.7/runreveal-linux-amd64.tar.gz"
+      sha256 "02f58e73c993964e168bf8255b98cb3e72a9529b0550d8bc04d9f855aa1810ef"
       define_method(:install) do
         bin.install "runreveal"
         ohai "✨ The runreveal client supports auto-completions!"
@@ -54,8 +54,8 @@ class Runreveal < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/runreveal/homebrew-runreveal/releases/download/v2026.11.3/runreveal-linux-arm64.tar.gz"
-      sha256 "1cf457a10b42d109f33334b6fe5220bddb096f18f7ad002154ed92c9252b98a0"
+      url "https://github.com/runreveal/homebrew-runreveal/releases/download/v2026.9.7/runreveal-linux-arm64.tar.gz"
+      sha256 "90c792ab45810a70c478db2a315bb1ceccbbee49d1a2d630607abc31f03e65ad"
       define_method(:install) do
         bin.install "runreveal"
         ohai "✨ The runreveal client supports auto-completions!"
